@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: stg_customers
+    description: "Flags local customers based on country"
+    columns:
+      - name: id
+        description: "The primary key for the customer"
+        tests:
+          - unique
+          - not_null
+    
